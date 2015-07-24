@@ -1,1 +1,2 @@
-Welcome to the Kervin-Levi-Decena---Internship wiki!
+> “After nourishment, shelter and companionship, stories are the thing we need most in the world.” 
+― Philip Pullman
