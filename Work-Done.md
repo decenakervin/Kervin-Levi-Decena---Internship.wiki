@@ -55,7 +55,7 @@
 * Added sign-up and log-in functionalities to the test website.
 
 ### July 20 - July 25
-* Introduced to a big ongoing project in the company. The project is a mobile app for both Android and IOS.
+* Introduced to a big ongoing project in the company. The project is a mobile app for both Android and IOS, and its CMS.
 * Helped in the API and CMS of the said mobile project. The CMS is a website written in Python using Flask framework that has CRUD functionalities for the mobile application.
 
 ### July 27 and July 28
