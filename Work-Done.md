@@ -12,7 +12,7 @@
 
 ### June 19 and June 20
 * Continued studying Yii Framework.
-* Studied techniques in creating user-interface using HTML5 and CSS3.
+* Studied techniques in designing user-interface using HTML5 and CSS3.
 
 ### June 23 - June 26
 * Made the three static pages for the mobile app website responsive.
