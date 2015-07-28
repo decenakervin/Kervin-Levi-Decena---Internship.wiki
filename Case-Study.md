@@ -12,4 +12,5 @@ After three weeks of studying designs, we proceeded with the back-end phase. The
 
 A study break was given after the training portal. For three days, I studied Flask (a web framework written in Python) through the vast online resources. It was a preparation for a project that I would be helping on. The said project includes an Android application, IOS application, and a CMS. I was assigned on the CMS, which is written in Flask. The modules I contributed on mostly include adding rows to the tables on the database.
 
-For the last week of our internship, 
+For the last week of our internship, I went back to the web application for a fashion-related company. With the experience given by the project I have worked on, I started the back-end of the project from scratch. Some of the features done include user authorization, uploading of photos, and selecting of data from the database.
+
