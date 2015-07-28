@@ -29,7 +29,7 @@
 * Worked on the register-via-facebook module.
 
 ### July 2
-* Fixed the user-interface for the homepage. 
+* Fixed the user-interface for the homepage. Utilized the predefined styles of Bootstrap CSS framework.
 * Created pagination for displaying the training programs.
 * Made the homepage and display training page responsive.
 
@@ -46,5 +46,19 @@
 ### July 9 and July 10
 * Improved the user interface for the homepage, display page, and training program profile page.
 
-### July 13 - July 16
-*
+### July 13
+* Studied the basic of Python.
+
+### July 14 - July 17
+* Studied Flask, a web framework for Python.
+* Created a test website using Flask.
+* Added sign-up and log-in functionalities to the test website.
+
+### July 20 - July 25
+* Introduced to an big ongoing project in the company. The project is a mobile app for both Android and IOS.
+* Helped in the API and CMS of the said mobile project. The CMS is a website written in Python using Flask framework that has CRUD functionalities for the mobile application.
+
+### July 27 -July 28
+* Went back on the website project for a fashion-related company. This time, was assigned to start the backend for the said project.
+* Started the backend using Flask. Created the log-in module and logout module.
+* Worked on the module for uploading photos.
