@@ -3,7 +3,7 @@ Internship is a give-and-take relationship between a company and its interns. Th
 The internship program offered by Seer can be divided into two phases: the Front-End and Back-End Phases. The Front-End Phase refers to the time spent on studying web designs and creating static pages using HTML, JavaScript, and CSS. On this phase, I have experienced working on two web development projects, one for a mobile application and the other is for a fashion-related company. On the other hand, Back-End Phase refers to the time spent on studying PHP with Yii Framework and Python with Flask framework. I have worked on three projects during this phase: first is a training portal, second is a content management system (CMS) for a mobile application, and the last is the same web application for the fashion-related company.
 
 ### Front-end phase: Trends and Technology
-The first project that I was introduced on is related to a mobile application. The task is to create static pages for the official website of the said mobile application. I created these static pages using HTML, CSS, and BootStrap. It was 2010 when smartphones started to sell more compared to personal computers (?). Until now, smartphones and its applications continue on reshaping the idea of convenient technology.
+The first project that I was introduced on is related to a mobile application. The task is to create static pages for the official website of the said mobile application. I created these static pages using HTML, CSS, and BootStrap. It was 2010 when smartphones started to sell more compared to personal computers (Rakestraw, et. al, 2012, p.1). Until now, smartphones and its applications continue on reshaping the idea of convenient technology.
 
 After finishing the first task, I was then introduced to another project. This time, the client was a fashion-related company. It was a new project and I was even invited to their client meeting. In the said client meeting, I observed well and listened to the requirements that the client demands. One of the requirements that caught my attention is the module where users of the application can upload and compile their OOTD or "Outfit of the Day". It was a strategic feature given that OOTD is a neverending trend in social media.
 
@@ -17,3 +17,6 @@ For the last week of our internship, the tasks went back to the web application 
 ***
 
 The experience I had during my internship is unforgettable. Seer helped me realize that developers should be independent enough to learn programming languages by themselves. School is not always there to teach us everything. Young developers like me should have the initiative to expand our technical skills.
+
+
+> Rakestraw, T.L., Eunni, R.V., & Kasugnati, R.R. (2012). _The Mobile Apps Industry: A Case Study_
