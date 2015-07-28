@@ -58,7 +58,7 @@
 * Introduced to a big ongoing project in the company. The project is a mobile app for both Android and IOS.
 * Helped in the API and CMS of the said mobile project. The CMS is a website written in Python using Flask framework that has CRUD functionalities for the mobile application.
 
-### July 27 -July 28
+### July 27 and July 28
 * Went back on the website project for a fashion-related company. This time, was assigned to start the backend for the said project.
 * Started the backend using Flask. Created the log-in module and logout module.
 * Worked on the module for uploading photos.
