@@ -3,4 +3,6 @@
 
 Here are the pages that tells the story of my internship:
 * [About](https://github.com/decenakervin/Kervin-Levi-Decena---Internship/wiki/About)
+* [Company](https://github.com/decenakervin/Kervin-Levi-Decena---Internship/wiki/Company)
 * [Case Study](https://github.com/decenakervin/Kervin-Levi-Decena---Internship/wiki/Case-Study)
+* [Work Done](https://github.com/decenakervin/Kervin-Levi-Decena---Internship/wiki/Work-Done)
