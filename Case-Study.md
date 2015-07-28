@@ -1,4 +1,4 @@
-Internship is a give-and-take relationship between a company and its interns. The company invests on the interns by honing their skills and supplying them with work experience. In return, interns help the company by putting their effort on finishing the tasks assigned to them. This case study highlights the projects that I have worked on as a Software Developer Intern for two months at Seer Technologies, Inc..
+Internship is a give-and-take relationship between a company and its interns. The company invests on the interns by honing their skills and supplying them with work experience. In return, interns help the company by putting their effort on finishing the tasks assigned to them. This case study highlights the projects that I have worked on as a Software Developer Intern for two months at Seer Technologies, Inc.. _[Note that the projects mentioned here are unnamed due to confidentiality.]_
 
 The internship program offered by Seer can be divided into two phases: the Front-End and Back-End Phases. The Front-End Phase refers to the time spent on studying web designs and creating static pages using HTML, JavaScript, and CSS. On this phase, I have experienced working on two web development projects, one for a mobile application and the other is for a fashion-related company. On the other hand, Back-End Phase refers to the time spent on studying PHP with Yii Framework and Python with Flask framework. I have worked on three projects during this phase: first is a training portal, second is a content management system (CMS) for a mobile application, and the last is the same web application for the fashion-related company.
 
@@ -12,5 +12,8 @@ After three weeks of studying designs, we proceeded with the back-end phase. The
 
 A study break was given after the training portal. For three days, I studied Flask (a web framework written in Python) through the vast online resources. It was a preparation for a project that I would be helping on. The said project includes an Android application, IOS application, and a CMS. I was assigned on the CMS, which is written in Flask. The modules I contributed on mostly include adding rows to the tables on the database.
 
-For the last week of our internship, I went back to the web application for a fashion-related company. With the experience given by the project I have worked on, I started the back-end of the project from scratch. Some of the features done include user authorization, uploading of photos, and selecting of data from the database.
+For the last week of our internship, the tasks went back to the web application for a fashion-related company. With the experience given by the project I have worked on, I started the back-end of the project from scratch. The functionalities I did include user authorization, uploading of photos, and selecting of data from the database.
 
+***
+
+The experience, 
