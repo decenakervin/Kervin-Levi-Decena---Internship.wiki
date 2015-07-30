@@ -12,11 +12,11 @@ After three weeks of studying designs, we proceeded with the back-end phase. The
 
 A study break was given after the training portal. For four days, with the help of online resources, I studied Flask, a web framework written in Python. It was a preparation for a project that I would be helping on. The said project includes an Android application, IOS application, and a CMS. I was assigned on the CMS, which is written in Flask. The modules I contributed on mostly include adding rows to the tables on the database.
 
-For the last week of our internship, the tasks went back to the web application for a fashion-related company. With the experience given by the project I have worked on, I started the back-end of the project from scratch. The functionalities I did include user registration and authorization, uploading of photos, and selecting of data from the database.
+For the last week of our internship, the tasks went back to the web application for a fashion-related company. With the experience given by the projects I have worked on, I started the back-end of the project from scratch. The functionalities I included are user registration and authorization, uploading of photos, and selecting of data from the database.
 
 ***
 
-The experience I had during my internship is unforgettable. Seer helped me realize that developers should be independent enough to learn programming languages by themselves. School is not always there to teach us everything. Young developers like me should have the initiative to expand our technical skills.
+The experiences I had during my internship is unforgettable. Seer helped me realize that developers should be independent enough to learn programming languages by themselves. School is not always there to teach us everything. Young developers like me should have the initiative to expand our technical skills.
 
 
 > Rakestraw, T.L., Eunni, R.V., & Kasugnati, R.R. (2012). _The Mobile Apps Industry: A Case Study_
