@@ -62,3 +62,8 @@
 * Went back on the website project for a fashion-related company. This time, was assigned to start the backend for the said project.
 * Started the backend using Flask. Created the log-in module and logout module.
 * Worked on the module for uploading photos.
+
+### July 29 and July 30
+* Deployed the training portal on Seer's test website.
+* Debugged the training portal.
+* Continued working on the website for fashion-related company.
